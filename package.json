@@ -1,6 +1,10 @@
 {
   "name": "fullstack-vite-glue",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dawidcxx/fullstack-vite-glue.git"
+  },
   "license": "SEE LICENSE IN LICENSE",
   "description": "Minimal glue between a Vite frontend and a Fetch API server.",
   "type": "module",
