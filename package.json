@@ -1,6 +1,6 @@
 {
   "name": "fullstack-vite-glue",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dawidcxx/fullstack-vite-glue.git"
@@ -37,6 +37,7 @@
     "hono.d.ts",
     "hono.js",
     "README.md",
+    "assets/banner.svg",
     "DOCS.md"
   ],
   "scripts": {

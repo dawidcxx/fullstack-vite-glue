@@ -1,11 +1,11 @@
-# ![Fullstack Vite Glue](assets/banner.svg)
+# ![Fullstack Vite Glue](https://raw.githubusercontent.com/dawidcxx/fullstack-vite-glue/main/assets/banner.svg)
 
 The missing 20% of Vite to give you 80% of the benefits
 without the bloat that full server-side rendering
 solutions bring. Let your clients do the rendering while
 you get the DevOps benefits of an integrated solution.
 
-[API reference: imports, runtime config, and routing](DOCS.md)
+[API reference: imports, runtime config, and routing](https://github.com/dawidcxx/fullstack-vite-glue/blob/main/DOCS.md)
 
 ## Frontend
 
@@ -100,7 +100,7 @@ docker run --rm -p 8080:8080 -e VITE_APP_NAME="My runtime app" my-image
 
 ## License
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/dawidcxx/fullstack-vite-glue/blob/main/LICENSE)
 
 ## LLM Notice
 
