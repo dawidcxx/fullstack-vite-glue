@@ -5,6 +5,8 @@ without the bloat that full server-side rendering
 solutions bring. Let your clients do the rendering while
 you get the DevOps benefits of an integrated solution.
 
+[API reference: imports, runtime config, and routing](DOCS.md)
+
 ## Frontend
 
 1. Add glue: `bun add fullstack-vite-glue`

@@ -32,7 +32,8 @@
     "vite.js",
     "hono.d.ts",
     "hono.js",
-    "README.md"
+    "README.md",
+    "DOCS.md"
   ],
   "scripts": {
     "test": "bun test ./end2end.js"
