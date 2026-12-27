@@ -1,0 +1,39 @@
+{
+  "name": "fullstack-vite-glue",
+  "version": "0.1.0",
+  "description": "Minimal glue between a Vite frontend and a Fetch API server.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./client": {
+      "types": "./client.d.ts",
+      "default": "./client.js"
+    },
+    "./hono": {
+      "types": "./hono.d.ts",
+      "default": "./hono.js"
+    },
+    "./lib": {
+      "types": "./lib.d.ts",
+      "default": "./lib.js"
+    },
+    "./vite": {
+      "types": "./vite.d.ts",
+      "default": "./vite.js"
+    }
+  },
+  "files": [
+    "client.d.ts",
+    "client.js",
+    "lib.d.ts",
+    "lib.js",
+    "vite.d.ts",
+    "vite.js",
+    "hono.d.ts",
+    "hono.js",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "bun test"
+  }
+}

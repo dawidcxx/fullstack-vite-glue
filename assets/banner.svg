@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title description">
+  <title id="title">Fullstack Vite Glue</title>
+  <desc id="description">A spiral-eyed glue bottle sticks Vite to a backend server.</desc>
+  <defs>
+    <linearGradient id="vite" x2=".6" y2="1">
+      <stop stop-color="#50efff"/><stop offset="1" stop-color="#a347ff"/>
+    </linearGradient>
+    <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#39315b"/>
+    </pattern>
+    <path id="star" d="M0-19Q2-2 16 0Q2 2 0 19Q-2 2-16 0Q-2-2 0-19" fill="#ffda50"/>
+    <g id="server">
+      <rect width="138" height="43" rx="11" fill="#ac94ff"/>
+      <path d="M10 8H126" stroke="#ded5ff" stroke-width="4"/>
+      <circle cx="21" cy="23" r="7" fill="#63ffcc" stroke-width="4"/>
+      <path d="M89 18v10m13-10v10m13-10v10" stroke-width="5"/>
+    </g>
+    <g id="eye">
+      <circle r="26" fill="white"/>
+      <path d="M0 0c-4-7-12 3-5 8C8 17 20-3 7-13S-21-9-19 6" fill="none" stroke-width="4.5"/>
+    </g>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="#17132d"/>
+  <ellipse cx="872" cy="150" rx="310" ry="138" fill="url(#dots)"/>
+  <g transform="translate(62 0) skewX(-9)" font-family="Arial, Helvetica, sans-serif" font-weight="900">
+    <text x="25" y="106" font-size="38" letter-spacing="9" fill="#61f5dc">FULLSTACK</text>
+    <path d="M374 92h134" stroke="#61f5dc" stroke-width="6"/>
+    <g font-size="117" letter-spacing="-6" stroke-width="4" stroke-linejoin="round">
+      <text x="20" y="224" fill="#7945dc" stroke="#7945dc">Vite Glue</text>
+      <text x="20" y="215" fill="#fff5da" stroke="#fff5da">Vite Glue</text>
+    </g>
+  </g>
+  <use href="#star" x="606" y="68"/>
+  <use href="#star" x="972" y="237"/>
+  <use href="#star" x="1129" y="55"/>
+  <use href="#star" transform="translate(740 252) scale(.7)"/>
+  <g stroke="#100c24" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#fff5da" d="M703 128Q768 170 833 123L934 132Q979 168 1042 115V189Q989 156 986 194v15a7 7 0 0 1-14 0q1-49-49-13H829Q786 165 786 200a9 9 0 0 1-18 0Q766 166 698 190Z"/>
+    <g transform="translate(1004 90) rotate(7 69 67)">
+      <use href="#server"/><use href="#server" y="45"/><use href="#server" y="90"/>
+    </g>
+    <g transform="rotate(-9 682 150)">
+      <path fill="url(#vite)" d="M598 90L679 105 761 90 680 235Z" stroke="#c3aaff" stroke-width="4"/>
+      <path fill="#ffe354" stroke-width="4" d="M659 72L716 61 703 106 730 100 667 202 680 144 650 151Z"/>
+    </g>
+    <g transform="translate(878 166) rotate(-8)">
+      <path d="M-23-90L-10-137Q0-148 10-137L23-90" fill="#ff804a"/>
+      <path d="M-33-68Q-78-57-74-17L-68 77Q-67 99-43 99H43Q67 99 68 77L74-17Q78-57 33-68Z" fill="#fff5da"/>
+      <rect x="-39" y="-94" width="78" height="31" rx="8" fill="#ff804a"/>
+      <path d="M-21-85v12M-7-85v12M7-85v12M21-85v12" stroke-width="4"/>
+      <path d="M-70 3Q0-16 70 3L65 67Q0 88-65 67Z" fill="#64efd8" stroke-width="4"/>
+      <use href="#eye" x="-29" y="-11"/>
+      <use href="#eye" x="29" y="-11"/>
+      <path d="M-41 22Q0 38 41 22Q35 64 0 64T-41 22" fill="#17132d"/>
+      <path d="M-23 55Q-8 39 15 51L19 72Q13 87 0 77L-4 64Z" fill="#ff7089" stroke-width="4"/>
+      <path d="M-46-45l15-4m62 0 15 4" fill="none"/>
+    </g>
+    <path d="M785 99l-22-12m33-5-13-24m161 29 18-21m-5 37 25-8" stroke="#ffda50"/>
+  </g>
+</svg>
