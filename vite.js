@@ -21,7 +21,8 @@ export function fullViteGluePlugin(env = {}, pages = {}) {
       configureServer(server) {
         return () => {
           server.middlewares.use((req, _res, next) => {
-            if (!req.url || (req.method !== "GET" && req.method !== "HEAD")) return next();
+            if (!req.url || (req.method !== "GET" && req.method !== "HEAD"))
+              return next();
             const url = new URL(req.originalUrl ?? req.url, "http://localhost");
             const page = getSpaFallbackPage(url.pathname, pages);
             if (page) req.url = `/${page}${url.search}`;
@@ -40,7 +41,10 @@ export function fullViteGluePlugin(env = {}, pages = {}) {
 export function getHtmlInputsFromPages(pages, prefix = ".") {
   return Object.fromEntries(
     // Page files -> Vite rollup inputs, e.g. { index: "/abs/index.html" }.
-    Object.values(pages).map((file) => [file.replace(/\.html$/, ""), resolve(prefix, file)]),
+    Object.values(pages).map((file) => [
+      file.replace(/\.html$/, ""),
+      resolve(prefix, file),
+    ]),
   );
 }
 

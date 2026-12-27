@@ -95,3 +95,11 @@ Now you can run your Vite app with runtime configuration:
 ```sh
 docker run --rm -p 8080:8080 -e VITE_APP_NAME="My runtime app" my-image
 ```
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+
+## LLM Notice
+
+Functional code written and reviewed by humans. Typescript files, tests and API docs are maintained by LLMs

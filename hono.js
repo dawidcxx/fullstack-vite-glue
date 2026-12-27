@@ -8,7 +8,10 @@ export function registerFrontend(app, { dist, config = {}, pages }) {
   const prelude = serializeConfigPrelude(config);
   const routes = new Map();
 
-  for (const entry of readdirSync(root, { recursive: true, withFileTypes: true })) {
+  for (const entry of readdirSync(root, {
+    recursive: true,
+    withFileTypes: true,
+  })) {
     if (!entry.isFile()) continue;
 
     const file = join(entry.parentPath, entry.name);
@@ -16,7 +19,8 @@ export function registerFrontend(app, { dist, config = {}, pages }) {
     routes.set(path, fileHandler(file, path, prelude));
   }
 
-  const aliases = pages ?? (routes.has("/index.html") ? { "/": "index.html" } : {});
+  const aliases =
+    pages ?? (routes.has("/index.html") ? { "/": "index.html" } : {});
   for (const [path, file] of Object.entries(aliases)) {
     if (routes.has(path)) throw new Error(`Duplicate GET route: ${path}`);
     const handler = routes.get(`/${file}`);

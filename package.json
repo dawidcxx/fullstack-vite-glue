@@ -1,6 +1,7 @@
 {
   "name": "fullstack-vite-glue",
   "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Minimal glue between a Vite frontend and a Fetch API server.",
   "type": "module",
   "sideEffects": false,
@@ -34,6 +35,6 @@
     "README.md"
   ],
   "scripts": {
-    "test": "bun test"
+    "test": "bun test ./end2end.js"
   }
 }
